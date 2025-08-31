@@ -11,12 +11,10 @@
             "id": "fff93d67506f124a",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.8.10"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.8.10"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "새 탭"
             }
           }
         ]
@@ -150,7 +148,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -162,13 +161,29 @@
       "command-palette:명령어 팔레트 열기": false
     }
   },
-  "active": "393a4cb33ab0e154",
+  "active": "fff93d67506f124a",
   "lastOpenFiles": [
-    "Welcome.md",
-    "무제.md",
+    "ai/repo/search_kream/auto_search_kream_version_1.py",
+    "ai/repo/search_kream/lotte.xlsx",
+    "ai/repo/search_kream/Lotte Gimhae 단체 리스트 제안_250828_여주 공유 (1).xlsx",
+    "ai/repo/search_kream/lotte5.xlsx",
+    "ai/repo/search_kream/Lotte Gimhae 단체 리스트 제안_250828_여주 공유 (3).xlsx",
+    "ai/repo/search_kream/lotte4.xlsx",
+    "ai/repo/search_kream/lotte3.xlsx",
+    "ai/repo/search_kream/__pycache__/kream_searcher.cpython-311.pyc",
+    "ai/repo/search_kream/__pycache__/utils.cpython-311.pyc",
+    "ai/repo/search_kream/__pycache__/excel_handler.cpython-311.pyc",
+    "ai/repo/search_kream/__pycache__/automation.cpython-311.pyc",
     "커리어/채용/Toss.md",
-    "커리어/채용",
-    "무제 폴더",
-    "커리어"
+    "ai/repo/search_kream/README.md",
+    "재태크/옷.md",
+    "재태크/250816.md",
+    "커리어/ai/repo/search_kream/README.md",
+    "커리어/ai/repo/testbed/README.md",
+    "커리어/ai/repo/testbed/claude.md",
+    "ai/repo/claude.md",
+    "ai/repo/strategy/claude.md",
+    "Welcome.md",
+    "무제.md"
   ]
 }
